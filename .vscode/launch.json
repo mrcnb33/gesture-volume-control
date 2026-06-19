@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Gesture Volume Control",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "python": "C:\\Users\\HP\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
